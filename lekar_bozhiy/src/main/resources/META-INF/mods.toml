@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="lekar_bozhiy"
+version="0.2.0"
+displayName="Лекарь Божий"
+description='''Класс «Лекарь Божий»: светящийся крест, панель способностей, молитвы и средневековая медицина.'''
+
+[[dependencies.lekar_bozhiy]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.lekar_bozhiy]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.lekar_bozhiy]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.7,)"
+ordering="AFTER"
+side="BOTH"

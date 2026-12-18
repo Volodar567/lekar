@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    " B ",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass_bottle"
+    },
+    "B": {
+      "item": "minecraft:spider_eye"
+    }
+  },
+  "result": {
+    "item": "lekar_bozhiy:antidote",
+    "count": 1
+  }
+}

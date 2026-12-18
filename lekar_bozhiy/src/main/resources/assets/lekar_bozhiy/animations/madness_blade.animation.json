@@ -1,0 +1,171 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.madness_blade.summon": {
+      "animation_length": 3.0,
+      "loop": false,
+      "bones": {
+        "blade_core": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -80
+            ],
+            "1.2": [
+              0,
+              0,
+              8
+            ],
+            "3.0": [
+              0,
+              0,
+              0
+            ]
+          },
+          "position": {
+            "0.0": [
+              0,
+              -8,
+              0
+            ],
+            "1.2": [
+              0,
+              1,
+              0
+            ],
+            "3.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "rune_channel": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -80
+            ],
+            "1.2": [
+              0,
+              0,
+              8
+            ],
+            "3.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "cross_guard": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -80
+            ],
+            "1.2": [
+              0,
+              0,
+              8
+            ],
+            "3.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.madness_blade.hover": {
+      "animation_length": 2.0,
+      "loop": true,
+      "bones": {
+        "blade_core": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0.45,
+              0
+            ],
+            "2.0": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -2
+            ],
+            "1.0": [
+              0,
+              0,
+              2
+            ],
+            "2.0": [
+              0,
+              0,
+              -2
+            ]
+          }
+        },
+        "rune_channel": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -2
+            ],
+            "1.0": [
+              0,
+              0,
+              2
+            ],
+            "2.0": [
+              0,
+              0,
+              -2
+            ]
+          }
+        }
+      }
+    },
+    "animation.madness_blade.held": {
+      "animation_length": 2.0,
+      "loop": true,
+      "bones": {
+        "blade_core": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -0.8
+            ],
+            "1.0": [
+              0,
+              0,
+              0.8
+            ],
+            "2.0": [
+              0,
+              0,
+              -0.8
+            ]
+          }
+        }
+      }
+    }
+  }
+}
